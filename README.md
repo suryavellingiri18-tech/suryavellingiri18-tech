@@ -1,127 +1,247 @@
-# <p align="center">
-  <img src="black_ribbonbanner.gif" width="100%" alt="Surya - Computer Science Student, Aspiring Multimedia & VFX Artist"/>
+# SURYA GIRI
+
+<p align="center">
+  <img src="black_ribbonbanner.gif" width="100%" alt="Surya Giri — Developer, Creator and Innovator"/>
 </p>
 
 <p align="center">
-  <p align="center">
-  <a href="https://www.artstation.com/saden_18"><img src="https://img.shields.io/badge/ARTSTATION-1F4E8C?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/></a>
-  <a href="https://www.behance.net/YOUR_BEHANCE_USERNAME"><img src="https://img.shields.io/badge/BEHANCE-1F4E8C?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba"><img src="https://img.shields.io/badge/LINKEDIN-1F4E8C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:suryavellingiri18@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <strong>DEVELOPER · CREATOR · INNOVATOR</strong>
+  <br/>
+  Computer Science Student | AI Application Developer | Creative Technologist
 </p>
 
-<h2 align="center">Tools & Software</h2>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/BLENDER-1F4E8C?style=for-the-badge&logo=blender&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AFTER_EFFECTS-1F4E8C?style=for-the-badge&logo=adobeaftereffects&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHOTOSHOP-4A7FB5?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ILLUSTRATOR-4A7FB5?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FIGMA-0A2A5E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAVINCI_RESOLVE-0A2A5E?style=for-the-badge&logo=davinciresolve&logoColor=white"/>
+  <a href="https://www.artstation.com/saden_18">
+    <img src="https://img.shields.io/badge/ARTSTATION-1F4E8C?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
+  </a>
+  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">
+    <img src="https://img.shields.io/badge/LINKEDIN-1F4E8C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:suryavellingiri18@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
-<!--<h2 align="center">Showreel</h2>
+---
 
-<p align="center">
-  <a href="YOUR_SHOWREEL_LINK"><img src="" width="80%" alt="Showreel Preview"/></a>
-</p>-->
+## 👨‍💻 About Me
 
-<h2 align="center">About Me</h2>
-
-<table align="center">
+<table>
   <tr>
-    <td width="30%" align="center"><img src="pixel_art.png" width="180" alt="Surya"/></td>
-    <td align="center">
- Hi, I’m <strong>Surya</strong> — a Computer Science student passionate about both programming and visual storytelling. I work with Python and C, and I’m currently exploring HTML and UI/UX design to bridge creative art with code.
+    <td width="30%" align="center">
+      <img src="pixel_art.png" width="180" alt="Surya pixel art avatar"/>
+    </td>
+    <td>
+      Hi! I'm <strong>Surya Giri</strong>, a Computer Science student and multidisciplinary developer interested in the intersection of software, artificial intelligence, technology and digital creativity.
+
+      I'm passionate about building applications, experimenting with emerging technologies, developing intelligent systems and creating visually engaging digital experiences.
+
+      From writing code and designing interfaces to exploring 3D environments and visual effects, I enjoy approaching technology from both an engineering and creative perspective.
+
+      I believe in learning by building, experimenting and continuously improving.
     </td>
   </tr>
 </table>
 
-<h2 align="center">V E N I &nbsp;·&nbsp; V I D I &nbsp;·&nbsp; V I C I</h2>
+- 🎓 Pursuing B.Sc. Computer Science at Karpagam Academy.
+- 💻 Interested in software engineering and full-stack web development.
+- 🤖 Building AI-powered applications and exploring intelligent assistants.
+- 🌐 Developing web applications and modern user interfaces.
+- 🎨 Exploring 3D design, VFX, compositing and visual storytelling.
+- 🚀 Interested in turning creative ideas into practical technology products.
+
+## 🛠️ Technologies & Skills
+
+### Programming Languages
 
 <p align="center">
-  <strong>I CAME.</strong><br>
-  <strong>I SAW.</strong><br>
-  <strong>I CONQUERED.</strong><br><br>
-  <sub><i>“Veni, vidi, vici.”</i></sub>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,ts&theme=dark" alt="Python, C, C++, HTML, CSS, JavaScript and TypeScript"/>
 </p>
-<h2 align="center">📊 GitHub Activity</h2>
+
+### Development & Frameworks
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📈-GitHub%20Stats-1F4E8C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub stats badge" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,git,github,vscode&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Git, GitHub and VS Code"/>
+</p>
+
+### AI & Emerging Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" alt="Python, TensorFlow and PyTorch"/>
+</p>
+
+*Exploring AI application development and intelligent systems. TensorFlow and PyTorch represent areas of interest, not claimed production proficiency.*
+
+### Creative Tools & Software
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=blender,ae,ps,ai,figma&theme=dark" alt="Blender, After Effects, Photoshop, Illustrator and Figma"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DAVINCI_RESOLVE-1F4E8C?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve"/>
+</p>
+
+---
+
+## 🚀 Projects & Experiments
+
+### GENXERAAI
+
+**AI · Technology · Web Development**
+
+Contributing to the development of GENXERAAI's digital platform, exploring modern web technologies, backend integration and practical application development.
+
+Areas of development include:
+
+- Modern responsive website interfaces.
+- Student registration and verification systems.
+- Administrative dashboards and authentication.
+- Google Apps Script and Google Sheets integration.
+- UI components, animations and interactive experiences.
+
+Repository: [GENXERAAI Website](https://github.com/snrsgenxeraai/website)
+
+### BitChord
+
+**Software Development · Personal Project**
+
+A personal software project representing my exploration of programming and application development.
+
+[Explore BitChord](https://github.com/suryavellingiri18-tech/bitchord-new)
+
+### VICTOR AI
+
+**Personal AI Assistant · Experimental Prototype**
+
+An experimental personal AI assistant concept inspired by intelligent fictional assistants.
+
+The project explores:
+
+- AI-powered conversational interaction.
+- A futuristic interface and HUD-inspired visual design.
+- Voice-based assistant interaction.
+- Gesture-recognition experiments.
+- Integrating different capabilities into a unified assistant experience.
+
+*Currently an experimental prototype.*
+
+---
+
+## 🎯 Currently Exploring
+
+- Artificial intelligence and AI-powered application development.
+- Software engineering and application architecture.
+- Full-stack web development.
+- Modern frontend development and UI/UX.
+- Automation and intelligent assistant systems.
+- 3D modelling, cinematic VFX and compositing.
+- Creative technology and interactive experiences.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GITHUB-ACTIVITY-1F4E8C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity"/>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=github_dark&bg_color=101828&title_color=E2E8F0&text_color=E2E8F0&icon_color=4A7FB5&border_color=101828"/>
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&border_color=F5F9FC"/>
-    <img height="175" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&border_color=F5F9FC"/>
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=github_dark" alt="GitHub statistics"/>
   </picture>
-
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=suryavellingiri18-tech&layout=compact&langs_count=5&theme=github_dark&bg_color=101828&title_color=E2E8F0&text_color=E2E8F0&icon_color=4A7FB5&border_color=101828"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=suryavellingiri18-tech&layout=compact&langs_count=5&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&border_color=F5F9FC"/>
-    <img height="175" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=suryavellingiri18-tech&layout=compact&langs_count=5&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&border_color=F5F9FC"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=github_dark&bg_color=101828&title_color=E2E8F0&text_color=E2E8F0&border_color=101828"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&border_color=F5F9FC"/>
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=github_dark" alt="Most used programming languages"/>
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-Programming-1F4E8C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming"/>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-</p>
+### Contribution Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-dark&hide_border=true&bg_color=101828&color=4A7FB5&line=4A7FB5"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=0A2A5E"/>
-    <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=0A2A5E"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-dark&hide_border=true&bg_color=101828&color=E2E8F0&line=4A7FB5&point=FFFFFF"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=4A7FB5&point=0A2A5E"/>
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=4A7FB5" alt="GitHub contribution activity graph"/>
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-Tamil%20%7C%20English-1F4E8C?style=for-the-badge&logo=globe&logoColor=white" alt="Languages: Tamil and English"/>
-</p>
-
-<h2 align="center">📌 Featured Repositories</h2>
+### 🏙️ My 2026 Contribution City
 
 <p align="center">
-  <strong>📁 BitChord</strong>
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Surya's 2026 GitHub contribution city in 3D"/>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=bitchord-new&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5&bg_color=101828"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=bitchord-new&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&bg_color=F5F9FC"/>
-    <img height="150" alt="BitChord" src="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=bitchord-new&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&bg_color=F5F9FC"/>
-  </picture>
+  <sub>Every contribution builds another part of the city.</sub>
+</p>
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=suryavellingiri18-tech&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5&bg_color=101828"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=suryavellingiri18-tech&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&bg_color=F5F9FC"/>
-    <img height="150" alt="Profile README" src="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=suryavellingiri18-tech&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&bg_color=F5F9FC"/>
-  </picture>
+---
+
+## 🏆 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/suryavellingiri18-tech/bitchord-new">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=bitchord-new&theme=github_dark&bg_color=101828&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5"/>
+  </a>
+  <a href="https://github.com/snrsgenxeraai/website">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snrsgenxeraai&repo=website&theme=github_dark&bg_color=101828&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5"/>
+  </a>
 </p>
 
 <p align="center">
-  <strong>📘 Profile README</strong>
+  <a href="https://github.com/suryavellingiri18-tech?tab=repositories">
+    <strong>Explore All My Repositories →</strong>
+  </a>
+</p>
+
+---
+
+## 🌱 Goals & Vision
+
+My goal is to become a multidisciplinary technologist capable of combining engineering, artificial intelligence and creative problem-solving.
+
+- Build useful and innovative software applications.
+- Develop intelligent AI-powered systems and assistants.
+- Strengthen full-stack development and software engineering skills.
+- Explore advanced 3D design, VFX and cinematic storytelling.
+- Create meaningful digital experiences through UI/UX and technology.
+- Build and contribute to impactful personal and collaborative projects.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.artstation.com/saden_18">
+    <img src="https://img.shields.io/badge/ArtStation-1F4E8C?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
+  </a>
+  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">
+    <img src="https://img.shields.io/badge/LinkedIn-1F4E8C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:suryavellingiri18@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/suryavellingiri18-tech?tab=repositories">View all repositories</a>
+  <sub>Languages: Tamil · English</sub>
 </p>
 
-<h2 align="center">Goals</h2>
+---
+
+## V E N I · V I D I · V I C I
 
 <p align="center">
-  <i>To build immersive visual experiences, sharpen my craft in VFX and design, and grow into a multidisciplinary artist who blends storytelling, motion, and technology.</i>
+  <strong>I CAME.</strong><br/>
+  <strong>I SAW.</strong><br/>
+  <strong>I CONQUERED.</strong><br/><br/>
+  <i>Veni, vidi, vici.</i>
 </p>
 
 <p align="center">
-  • Master cinematic VFX and compositing workflows<br>
-  • Strengthen storytelling through motion design and visual direction<br>
-  • Build a polished portfolio of artistic and technical work<br>
-  • Turn creative passion into impactful, professional projects
+  <i>Building. Creating. Learning. Evolving.</i>
 </p>
