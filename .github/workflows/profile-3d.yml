@@ -18,17 +18,68 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Generate 3D contribution calendar
-        uses: yoshi389111/github-profile-3d-contrib@latest
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          # Generate the complete 2026 calendar rather than the default period.
           YEAR: "2026"
+
+      - name: Validate generated SVGs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          output = Path("profile-3d-contrib")
+          expected = (
+              "profile-green-animate.svg",
+              "profile-green.svg",
+              "profile-season-animate.svg",
+              "profile-season.svg",
+              "profile-south-season-animate.svg",
+              "profile-south-season.svg",
+              "profile-night-view.svg",
+              "profile-night-green.svg",
+              "profile-night-rainbow.svg",
+              "profile-gitblock.svg",
+          )
+
+          missing = [name for name in expected if not (output / name).is_file()]
+          if missing:
+              raise SystemExit(f"Missing expected SVG files: {', '.join(missing)}")
+
+          svg_files = sorted(output.glob("*.svg"))
+          if not svg_files:
+              raise SystemExit("No SVG files were generated")
+
+          svg_root = "{http://www.w3.org/2000/svg}svg"
+          for path in svg_files:
+              try:
+                  root = ET.parse(path).getroot()
+              except (ET.ParseError, OSError) as error:
+                  raise SystemExit(f"Invalid SVG XML in {path}: {error}") from error
+              if root.tag != svg_root:
+                  raise SystemExit(f"Invalid SVG root element in {path}: {root.tag}")
+
+          print(f"Validated {len(svg_files)} SVG files")
+          PY
 
       - name: Commit generated images
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A .
+          git add -- \
+            profile-3d-contrib/profile-green-animate.svg \
+            profile-3d-contrib/profile-green.svg \
+            profile-3d-contrib/profile-season-animate.svg \
+            profile-3d-contrib/profile-season.svg \
+            profile-3d-contrib/profile-south-season-animate.svg \
+            profile-3d-contrib/profile-south-season.svg \
+            profile-3d-contrib/profile-night-view.svg \
+            profile-3d-contrib/profile-night-green.svg \
+            profile-3d-contrib/profile-night-rainbow.svg \
+            profile-3d-contrib/profile-gitblock.svg
           if git commit -m "chore: update 2026 contribution city"; then
             git push
           fi

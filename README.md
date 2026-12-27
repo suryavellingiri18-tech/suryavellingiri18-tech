@@ -11,37 +11,26 @@
 </p>
 
 <p align="center">
-  <a href="https://www.artstation.com/saden_18">
-    <img src="https://img.shields.io/badge/ARTSTATION-1F4E8C?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
-  </a>
-  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">
-    <img src="https://img.shields.io/badge/LINKEDIN-1F4E8C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:suryavellingiri18@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.artstation.com/saden_18">ArtStation</a>
+  · <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">LinkedIn</a>
+  · <a href="mailto:suryavellingiri18@gmail.com">Email</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="30%" align="center">
-      <img src="pixel_art.png" width="180" alt="Surya pixel art avatar"/>
-    </td>
-    <td>
-      Hi! I'm <strong>Surya Giri</strong>, a Computer Science student and multidisciplinary developer interested in the intersection of software, artificial intelligence, technology and digital creativity.
+<p align="center">
+  <img src="./pixel_art.png" width="160" alt="Pixel art portrait of Surya Giri"/>
+</p>
 
-      I'm passionate about building applications, experimenting with emerging technologies, developing intelligent systems and creating visually engaging digital experiences.
+Hi! I'm **Surya Giri**, a multidisciplinary Computer Science student interested in the intersection of software, artificial intelligence, technology and digital creativity.
 
-      From writing code and designing interfaces to exploring 3D environments and visual effects, I enjoy approaching technology from both an engineering and creative perspective.
+I'm passionate about building applications, experimenting with emerging technologies, developing intelligent systems and creating visually engaging digital experiences.
 
-      I believe in learning by building, experimenting and continuously improving.
-    </td>
-  </tr>
-</table>
+From writing code and designing interfaces to exploring 3D environments and visual effects, I enjoy approaching technology from both an engineering and creative perspective.
+
+I believe in learning by building, experimenting and continuously improving.
 
 - 🎓 Pursuing B.Sc. Computer Science at Karpagam Academy.
 - 💻 Interested in software engineering and full-stack web development.
@@ -55,31 +44,27 @@
 ### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,ts&theme=dark" alt="Python, C, C++, HTML, CSS, JavaScript and TypeScript"/>
+  Python · C · C++ (basic) · HTML · CSS · JavaScript · TypeScript
 </p>
 
 ### Development & Frameworks
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,git,github,vscode&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Git, GitHub and VS Code"/>
+  React · Next.js · Node.js · Tailwind CSS · Git · GitHub · Visual Studio Code
 </p>
 
 ### AI & Emerging Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" alt="Python, TensorFlow and PyTorch"/>
+  Python-based AI application development and experimentation
 </p>
 
-*Exploring AI application development and intelligent systems. TensorFlow and PyTorch represent areas of interest, not claimed production proficiency.*
+*TensorFlow and PyTorch are learning interests, not claims of professional proficiency.*
 
 ### Creative Tools & Software
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=blender,ae,ps,ai,figma&theme=dark" alt="Blender, After Effects, Photoshop, Illustrator and Figma"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DAVINCI_RESOLVE-1F4E8C?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve"/>
+  Blender · Adobe After Effects · Adobe Photoshop · Adobe Illustrator · Figma · DaVinci Resolve
 </p>
 
 ---
@@ -106,7 +91,7 @@ Repository: [GENXERAAI Website](https://github.com/snrsgenxeraai/website)
 
 **Software Development · Personal Project**
 
-A personal software project representing my exploration of programming and application development.
+A modern YouTube music client with clean aesthetics inspired by Apple Music.
 
 [Explore BitChord](https://github.com/suryavellingiri18-tech/bitchord-new)
 
@@ -140,57 +125,23 @@ The project explores:
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GITHUB-ACTIVITY-1F4E8C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=github_dark&bg_color=101828&title_color=E2E8F0&text_color=E2E8F0&icon_color=4A7FB5&border_color=101828"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&icon_color=4A7FB5&border_color=F5F9FC"/>
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=suryavellingiri18-tech&show_icons=true&theme=github_dark" alt="GitHub statistics"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=github_dark&bg_color=101828&title_color=E2E8F0&text_color=E2E8F0&border_color=101828"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=default&bg_color=F5F9FC&title_color=0A2A5E&text_color=1F4E8C&border_color=F5F9FC"/>
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryavellingiri18-tech&layout=compact&langs_count=6&theme=github_dark" alt="Most used programming languages"/>
-  </picture>
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-dark&hide_border=true&bg_color=101828&color=E2E8F0&line=4A7FB5&point=FFFFFF"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=4A7FB5&point=0A2A5E"/>
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suryavellingiri18-tech&theme=github-light&hide_border=true&bg_color=F5F9FC&color=0A2A5E&line=4A7FB5" alt="GitHub contribution activity graph"/>
-  </picture>
+  Current repositories and contribution activity are available on my
+  <a href="https://github.com/suryavellingiri18-tech">GitHub profile</a>.
 </p>
 
 ### 🏙️ My 2026 Contribution City
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Surya's 2026 GitHub contribution city in 3D"/>
-</p>
-
-<p align="center">
-  <sub>Every contribution builds another part of the city.</sub>
-</p>
+The contribution workflow is configured to generate and commit the full-year 2026 3D city, including `profile-3d-contrib/profile-green-animate.svg` and the static variant. Those files are not present yet, so add the image here only after a successful workflow run confirms the SVG exists.
 
 ---
 
 ## 🏆 Featured Repositories
 
-<p align="center">
-  <a href="https://github.com/suryavellingiri18-tech/bitchord-new">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=suryavellingiri18-tech&repo=bitchord-new&theme=github_dark&bg_color=101828&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5"/>
-  </a>
-  <a href="https://github.com/snrsgenxeraai/website">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snrsgenxeraai&repo=website&theme=github_dark&bg_color=101828&title_color=E6EDF3&text_color=E6EDF3&icon_color=4A7FB5"/>
-  </a>
-</p>
+- [BitChord](https://github.com/suryavellingiri18-tech/bitchord-new) — A modern YouTube music client with clean aesthetics inspired by Apple Music.
+- [GENXERAAI Website](https://github.com/snrsgenxeraai/website) — A collaborative digital platform I contribute to, including web interfaces, registration, admin and integration work.
 
 <p align="center">
   <a href="https://github.com/suryavellingiri18-tech?tab=repositories">
@@ -216,15 +167,9 @@ My goal is to become a multidisciplinary technologist capable of combining engin
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.artstation.com/saden_18">
-    <img src="https://img.shields.io/badge/ArtStation-1F4E8C?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
-  </a>
-  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">
-    <img src="https://img.shields.io/badge/LinkedIn-1F4E8C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:suryavellingiri18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.artstation.com/saden_18">ArtStation</a>
+  · <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">LinkedIn</a>
+  · <a href="mailto:suryavellingiri18@gmail.com">Email</a>
 </p>
 
 <p align="center">
