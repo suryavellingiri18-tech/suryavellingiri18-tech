@@ -11,18 +11,18 @@
 </p>
 
 <p align="center">
-  <a href="https://www.artstation.com/saden_18">ArtStation</a>
-  · <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">LinkedIn</a>
-  · <a href="mailto:suryavellingiri18@gmail.com">Email</a>
+  <a href="https://www.artstation.com/saden_18"><img width="32" height="32" src="https://cdn.simpleicons.org/artstation/13AFF0" alt="ArtStation"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba"><img width="32" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;
+  <a href="mailto:suryavellingiri18@gmail.com"><img width="32" height="32" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail"/></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+<img align="left" src="./pixel_art.png" width="200" alt="Pixel art portrait of Surya Giri"/>
 
-<p align="center">
-  <img src="./pixel_art.png" width="160" alt="Pixel art portrait of Surya Giri"/>
-</p>
+## 👨‍💻 About Me
 
 Hi! I'm **Surya Giri**, a multidisciplinary Computer Science student interested in the intersection of software, artificial intelligence, technology and digital creativity.
 
@@ -31,6 +31,8 @@ I'm passionate about building applications, experimenting with emerging technolo
 From writing code and designing interfaces to exploring 3D environments and visual effects, I enjoy approaching technology from both an engineering and creative perspective.
 
 I believe in learning by building, experimenting and continuously improving.
+
+<br clear="left"/>
 
 - 🎓 Pursuing B.Sc. Computer Science at Karpagam Academy.
 - 💻 Interested in software engineering and full-stack web development.
@@ -44,27 +46,32 @@ I believe in learning by building, experimenting and continuously improving.
 ### Programming Languages
 
 <p align="center">
-  Python · C · C++ (basic) · HTML · CSS · JavaScript · TypeScript
+  <img width="100%" src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts&perline=7&theme=dark" alt="Python, C, basic C++, HTML, CSS, JavaScript and TypeScript"/>
 </p>
 
 ### Development & Frameworks
 
 <p align="center">
-  React · Next.js · Node.js · Tailwind CSS · Git · GitHub · Visual Studio Code
+  <img width="100%" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,git,github,vscode&perline=7&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Git, GitHub and Visual Studio Code"/>
 </p>
 
 ### AI & Emerging Technologies
 
 <p align="center">
-  Python-based AI application development and experimentation
+  <img width="64" src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python"/>
 </p>
 
-*TensorFlow and PyTorch are learning interests, not claims of professional proficiency.*
+I build and experiment with Python-based AI applications.
+
+*Learning interests: TensorFlow · PyTorch*
 
 ### Creative Tools & Software
 
 <p align="center">
-  Blender · Adobe After Effects · Adobe Photoshop · Adobe Illustrator · Figma · DaVinci Resolve
+  <img width="100%" src="https://skillicons.dev/icons?i=blender,ae,ps,ai,figma&perline=5&theme=dark" alt="Blender, Adobe After Effects, Adobe Photoshop, Adobe Illustrator and Figma"/>
+  <br/>
+  <img width="32" height="32" src="https://cdn.simpleicons.org/davinciresolve/FFFFFF" alt="DaVinci Resolve"/>
+  <strong>DaVinci Resolve</strong>
 </p>
 
 ---
@@ -134,20 +141,42 @@ The project explores:
 
 ### 🏙️ My 2026 Contribution City
 
-The contribution workflow is configured to generate and commit the full-year 2026 3D city, including `profile-3d-contrib/profile-green-animate.svg` and the static variant. Those files are not present yet, so add the image here only after a successful workflow run confirms the SVG exists.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg"/>
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Surya's full-year 2026 animated GitHub contribution city in 3D"/>
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Every contribution builds another part of the city.</sub>
+</p>
 
 ---
 
 ## 🏆 Featured Repositories
 
-- [BitChord](https://github.com/suryavellingiri18-tech/bitchord-new) — A modern YouTube music client with clean aesthetics inspired by Apple Music.
-- [GENXERAAI Website](https://github.com/snrsgenxeraai/website) — A collaborative digital platform I contribute to, including web interfaces, registration, admin and integration work.
-
 <p align="center">
-  <a href="https://github.com/suryavellingiri18-tech?tab=repositories">
-    <strong>Explore All My Repositories →</strong>
-  </a>
+  <strong>FEATURED WORK · SOFTWARE · COLLABORATION</strong>
 </p>
+
+### 🎧 BitChord
+
+**Software Development · Personal Project**
+
+A modern YouTube music client with clean aesthetics inspired by Apple Music.
+
+[View the BitChord repository →](https://github.com/suryavellingiri18-tech/bitchord-new)
+
+### 🤝 GENXERAAI Website
+
+**Collaborative Web Development · Contribution**
+
+A collaborative digital platform I contribute to, including web interfaces, registration, admin and integration work.
+
+[View the GENXERAAI Website repository →](https://github.com/snrsgenxeraai/website)
+
+[Explore all my repositories →](https://github.com/suryavellingiri18-tech?tab=repositories)
 
 ---
 
@@ -167,9 +196,11 @@ My goal is to become a multidisciplinary technologist capable of combining engin
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.artstation.com/saden_18">ArtStation</a>
-  · <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba">LinkedIn</a>
-  · <a href="mailto:suryavellingiri18@gmail.com">Email</a>
+  <a href="https://www.artstation.com/saden_18"><img width="32" height="32" src="https://cdn.simpleicons.org/artstation/13AFF0" alt="ArtStation"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/surya-giri-55a5b43ba"><img width="32" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;
+  <a href="mailto:suryavellingiri18@gmail.com"><img width="32" height="32" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail"/></a>
 </p>
 
 <p align="center">
