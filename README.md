@@ -46,13 +46,13 @@ I believe in learning by building, experimenting and continuously improving.
 ### Programming Languages
 
 <p align="center">
-  <img width="100%" src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts&perline=7&theme=dark" alt="Python, C, basic C++, HTML, CSS, JavaScript and TypeScript"/>
+  <img width="256" src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts&perline=4&theme=dark" alt="Python, C, basic C++, HTML, CSS, JavaScript and TypeScript"/>
 </p>
 
 ### Development & Frameworks
 
 <p align="center">
-  <img width="100%" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,git,github,vscode&perline=7&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Git, GitHub and Visual Studio Code"/>
+  <img width="256" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,git,github,vscode&perline=4&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Git, GitHub and Visual Studio Code"/>
 </p>
 
 ### AI & Emerging Technologies
@@ -68,7 +68,7 @@ I build and experiment with Python-based AI applications.
 ### Creative Tools & Software
 
 <p align="center">
-  <img width="100%" src="https://skillicons.dev/icons?i=blender,ae,ps,ai,figma&perline=5&theme=dark" alt="Blender, Adobe After Effects, Adobe Photoshop, Adobe Illustrator and Figma"/>
+  <img width="320" src="https://skillicons.dev/icons?i=blender,ae,ps,ai,figma&perline=5&theme=dark" alt="Blender, Adobe After Effects, Adobe Photoshop, Adobe Illustrator and Figma"/>
   <br/>
   <img width="32" height="32" src="https://cdn.simpleicons.org/davinciresolve/FFFFFF" alt="DaVinci Resolve"/>
   <strong>DaVinci Resolve</strong>
